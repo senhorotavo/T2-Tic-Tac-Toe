@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/image_background"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- Mensagem do Jogo -->
+    <TextView
+        android:id="@+id/tvMsg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:text="@string/vez_jogador_x"
+        android:textAlignment="center"
+        android:textColor="@color/texto_mensagem"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Tabuleiro com stretchColumns="*" -->
+    <TableLayout
+        android:id="@+id/tableBoard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <!-- Linha 0 -->
+        <TableRow>
+            <Button
+                android:id="@+id/b00"
+                android:tag="0,0"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/b01"
+                android:tag="0,1"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/b02"
+                android:tag="0,2"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <!-- Linha 1 -->
+        <TableRow>
+            <Button
+                android:id="@+id/b10"
+                android:tag="1,0"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/b11"
+                android:tag="1,1"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/b12"
+                android:tag="1,2"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <!-- Linha 2 -->
+        <TableRow>
+            <Button
+                android:id="@+id/b20"
+                android:tag="2,0"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/b21"
+                android:tag="2,1"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+            <Button
+                android:id="@+id/b22"
+                android:tag="2,2"
+                android:onClick="onClickBotao"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_margin="4dp"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Botão de Jogar Novamente -->
+    <Button
+        android:id="@+id/btn_reiniciar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/jogar_novamente"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:visibility="gone" />
+
+</LinearLayout>

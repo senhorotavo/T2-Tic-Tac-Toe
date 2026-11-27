@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">T2_Batata_Tic-Tac-Toe</string>
+    <string name="vez_jogador_x">Vez do Jogador X</string>
+    <string name="vez_jogador_o">Vez do Jogador O</string>
+    <string name="vitoria_jogador_x">Jogador X Venceu!</string>
+    <string name="vitoria_jogador_o">Jogador O Venceu!</string>
+    <string name="empate_deu_velha">Deu Velha! (Empate)</string>
+    <string name="jogar_novamente">JOGAR NOVAMENTE</string>
+</resources>
